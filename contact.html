@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact OlatechDev for full-stack development, AI systems, automation and SaaS builds." />
+    <title>Contact | OlatechDev</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark"></span><span>OlatechDev</span></a>
+        <button class="menu-toggle" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="technology.html">Technology</a>
+          <a href="projects.html">Projects</a>
+          <a href="ai-automation.html">AI & Automation</a>
+          <a href="process.html">Process</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="nav-cta" href="contact.html">Start a Project</a>
+      </header>
+
+      <main>
+        <section class="section reveal contact">
+          <div class="contact-copy">
+            <p class="section-kicker">Contact</p>
+            <h2>Have an idea? Let’s build it.</h2>
+            <p>Tell me what you are trying to build, what problem you are solving or what you want to automate. I will help turn the idea into a practical technical solution.</p>
+            <div class="contact-links">
+              <a href="mailto:qoyumolatech@gmail.com">qoyumolatech@gmail.com</a>
+              <a href="tel:09114863753">09114863753</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn profile: update URL</a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub profile: update URL</a>
+            </div>
+          </div>
+
+          <form class="contact-form" novalidate>
+            <div class="form-field"><label for="name">Name</label><input id="name" name="name" type="text" required /></div>
+            <div class="form-field"><label for="email">Email</label><input id="email" name="email" type="email" required /></div>
+            <div class="form-field"><label for="company">Company</label><input id="company" name="company" type="text" /></div>
+            <div class="form-field"><label for="type">Project type</label><select id="type" name="type"><option>AI Application</option><option>Automation</option><option>SaaS</option><option>CRM / Internal Tool</option><option>Website / Platform</option></select></div>
+            <div class="form-field"><label for="budget">Budget range</label><select id="budget" name="budget"><option>Under $5k</option><option>$5k – $15k</option><option>$15k – $50k</option><option>$50k+</option></select></div>
+            <div class="form-field form-field--full"><label for="message">Project description</label><textarea id="message" name="message" rows="5" required></textarea></div>
+            <button class="btn btn-primary btn-full" type="submit">Let’s Build Something</button>
+            <p class="form-note">This form is frontend-ready and can be connected to an API, webhook, email service, Supabase or n8n later.</p>
+            <div class="form-status" id="form-status" aria-live="polite"></div>
+          </form>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>© 2026 OlatechDev.</p>
+        <a href="#top">Back to top</a>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
